@@ -1,5 +1,5 @@
 {
-    "name": "backpack/generators",
+    "name": "tannhatcms/generators",
     "description": "Generate files for laravel projects",
     "keywords": [
         "generators",
@@ -25,7 +25,12 @@
         }
     ],
     "require": {
-        "backpack/crud": "^7.0.0-alpha"
+        "tannhatcms/crud": "^6.8.9"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "replace": {
+        "backpack/generators": "^4.0.7"
     },
     "autoload": {
         "psr-4": {
